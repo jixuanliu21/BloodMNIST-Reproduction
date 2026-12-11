@@ -1,0 +1,18 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If using these reproduction materials, cite this project and the original study identified in the asset manifest.",
+  "title": "BloodMNIST-Reproduction",
+  "type": "software",
+  "authors": [
+    {
+      "name": "HemaAgent"
+    }
+  ],
+  "references": [
+    {
+      "type": "generic",
+      "title": "MedMNIST v2: A large-scale lightweight benchmark for 2D and 3D biomedical image classification",
+      "doi": "10.1038/s41597-022-01721-8"
+    }
+  ]
+}

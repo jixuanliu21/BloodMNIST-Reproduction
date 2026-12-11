@@ -1,0 +1,193 @@
+run,true_class,predicted_class,count
+42,basophil,basophil,232
+42,basophil,eosinophil,0
+42,basophil,erythroblast,0
+42,basophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",6
+42,basophil,lymphocyte,0
+42,basophil,monocyte,4
+42,basophil,neutrophil,2
+42,basophil,platelet,0
+42,eosinophil,basophil,3
+42,eosinophil,eosinophil,617
+42,eosinophil,erythroblast,0
+42,eosinophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",3
+42,eosinophil,lymphocyte,0
+42,eosinophil,monocyte,1
+42,eosinophil,neutrophil,0
+42,eosinophil,platelet,0
+42,erythroblast,basophil,0
+42,erythroblast,eosinophil,0
+42,erythroblast,erythroblast,299
+42,erythroblast,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",7
+42,erythroblast,lymphocyte,2
+42,erythroblast,monocyte,0
+42,erythroblast,neutrophil,1
+42,erythroblast,platelet,2
+42,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",basophil,9
+42,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",eosinophil,0
+42,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",erythroblast,2
+42,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)","immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",520
+42,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",lymphocyte,7
+42,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",monocyte,26
+42,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",neutrophil,15
+42,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",platelet,0
+42,lymphocyte,basophil,0
+42,lymphocyte,eosinophil,0
+42,lymphocyte,erythroblast,2
+42,lymphocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",4
+42,lymphocyte,lymphocyte,236
+42,lymphocyte,monocyte,1
+42,lymphocyte,neutrophil,0
+42,lymphocyte,platelet,0
+42,monocyte,basophil,1
+42,monocyte,eosinophil,0
+42,monocyte,erythroblast,0
+42,monocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",12
+42,monocyte,lymphocyte,5
+42,monocyte,monocyte,266
+42,monocyte,neutrophil,0
+42,monocyte,platelet,0
+42,neutrophil,basophil,1
+42,neutrophil,eosinophil,1
+42,neutrophil,erythroblast,0
+42,neutrophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",11
+42,neutrophil,lymphocyte,0
+42,neutrophil,monocyte,1
+42,neutrophil,neutrophil,652
+42,neutrophil,platelet,0
+42,platelet,basophil,0
+42,platelet,eosinophil,0
+42,platelet,erythroblast,0
+42,platelet,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",0
+42,platelet,lymphocyte,0
+42,platelet,monocyte,0
+42,platelet,neutrophil,0
+42,platelet,platelet,470
+43,basophil,basophil,227
+43,basophil,eosinophil,3
+43,basophil,erythroblast,1
+43,basophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",8
+43,basophil,lymphocyte,1
+43,basophil,monocyte,4
+43,basophil,neutrophil,0
+43,basophil,platelet,0
+43,eosinophil,basophil,4
+43,eosinophil,eosinophil,614
+43,eosinophil,erythroblast,0
+43,eosinophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",3
+43,eosinophil,lymphocyte,0
+43,eosinophil,monocyte,2
+43,eosinophil,neutrophil,0
+43,eosinophil,platelet,1
+43,erythroblast,basophil,0
+43,erythroblast,eosinophil,0
+43,erythroblast,erythroblast,298
+43,erythroblast,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",8
+43,erythroblast,lymphocyte,1
+43,erythroblast,monocyte,0
+43,erythroblast,neutrophil,3
+43,erythroblast,platelet,1
+43,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",basophil,9
+43,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",eosinophil,0
+43,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",erythroblast,2
+43,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)","immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",524
+43,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",lymphocyte,7
+43,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",monocyte,21
+43,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",neutrophil,16
+43,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",platelet,0
+43,lymphocyte,basophil,0
+43,lymphocyte,eosinophil,0
+43,lymphocyte,erythroblast,1
+43,lymphocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",5
+43,lymphocyte,lymphocyte,236
+43,lymphocyte,monocyte,1
+43,lymphocyte,neutrophil,0
+43,lymphocyte,platelet,0
+43,monocyte,basophil,0
+43,monocyte,eosinophil,0
+43,monocyte,erythroblast,1
+43,monocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",19
+43,monocyte,lymphocyte,7
+43,monocyte,monocyte,256
+43,monocyte,neutrophil,1
+43,monocyte,platelet,0
+43,neutrophil,basophil,0
+43,neutrophil,eosinophil,1
+43,neutrophil,erythroblast,0
+43,neutrophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",13
+43,neutrophil,lymphocyte,0
+43,neutrophil,monocyte,0
+43,neutrophil,neutrophil,652
+43,neutrophil,platelet,0
+43,platelet,basophil,0
+43,platelet,eosinophil,0
+43,platelet,erythroblast,0
+43,platelet,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",0
+43,platelet,lymphocyte,0
+43,platelet,monocyte,0
+43,platelet,neutrophil,0
+43,platelet,platelet,470
+44,basophil,basophil,229
+44,basophil,eosinophil,0
+44,basophil,erythroblast,0
+44,basophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",11
+44,basophil,lymphocyte,0
+44,basophil,monocyte,3
+44,basophil,neutrophil,1
+44,basophil,platelet,0
+44,eosinophil,basophil,2
+44,eosinophil,eosinophil,618
+44,eosinophil,erythroblast,0
+44,eosinophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",3
+44,eosinophil,lymphocyte,0
+44,eosinophil,monocyte,1
+44,eosinophil,neutrophil,0
+44,eosinophil,platelet,0
+44,erythroblast,basophil,0
+44,erythroblast,eosinophil,0
+44,erythroblast,erythroblast,302
+44,erythroblast,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",4
+44,erythroblast,lymphocyte,0
+44,erythroblast,monocyte,1
+44,erythroblast,neutrophil,4
+44,erythroblast,platelet,0
+44,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",basophil,11
+44,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",eosinophil,2
+44,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",erythroblast,2
+44,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)","immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",524
+44,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",lymphocyte,7
+44,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",monocyte,17
+44,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",neutrophil,16
+44,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",platelet,0
+44,lymphocyte,basophil,0
+44,lymphocyte,eosinophil,0
+44,lymphocyte,erythroblast,2
+44,lymphocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",8
+44,lymphocyte,lymphocyte,233
+44,lymphocyte,monocyte,0
+44,lymphocyte,neutrophil,0
+44,lymphocyte,platelet,0
+44,monocyte,basophil,1
+44,monocyte,eosinophil,0
+44,monocyte,erythroblast,2
+44,monocyte,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",24
+44,monocyte,lymphocyte,5
+44,monocyte,monocyte,251
+44,monocyte,neutrophil,1
+44,monocyte,platelet,0
+44,neutrophil,basophil,0
+44,neutrophil,eosinophil,1
+44,neutrophil,erythroblast,0
+44,neutrophil,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",15
+44,neutrophil,lymphocyte,0
+44,neutrophil,monocyte,1
+44,neutrophil,neutrophil,649
+44,neutrophil,platelet,0
+44,platelet,basophil,0
+44,platelet,eosinophil,0
+44,platelet,erythroblast,0
+44,platelet,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",0
+44,platelet,lymphocyte,0
+44,platelet,monocyte,0
+44,platelet,neutrophil,0
+44,platelet,platelet,470

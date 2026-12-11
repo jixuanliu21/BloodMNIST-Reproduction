@@ -1,0 +1,23 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 100,
+  "batch_size": 128,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "milestones": [
+    50,
+    75
+  ],
+  "gamma": 0.1,
+  "loss": "CrossEntropyLoss",
+  "precision": "float32",
+  "selection": "strict improvement in validation AUC, earliest on ties",
+  "device": "mps",
+  "fallback": "0",
+  "torch": "2.8.0",
+  "upstream_commit": "70b6b3a7ad7afddff1df2a3b735235830fbdb142"
+}

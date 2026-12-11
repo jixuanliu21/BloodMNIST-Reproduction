@@ -1,0 +1,94 @@
+{
+  "partitions": {
+    "train": {
+      "images": [
+        11959,
+        28,
+        28,
+        3
+      ],
+      "labels": [
+        11959,
+        1
+      ],
+      "image_dtype": "uint8",
+      "label_dtype": "uint8",
+      "label_range": [
+        0,
+        7
+      ],
+      "counts": [
+        852,
+        2181,
+        1085,
+        2026,
+        849,
+        993,
+        2330,
+        1643
+      ]
+    },
+    "val": {
+      "images": [
+        1712,
+        28,
+        28,
+        3
+      ],
+      "labels": [
+        1712,
+        1
+      ],
+      "image_dtype": "uint8",
+      "label_dtype": "uint8",
+      "label_range": [
+        0,
+        7
+      ],
+      "counts": [
+        122,
+        312,
+        155,
+        290,
+        122,
+        143,
+        333,
+        235
+      ]
+    },
+    "test": {
+      "images": [
+        3421,
+        28,
+        28,
+        3
+      ],
+      "labels": [
+        3421,
+        1
+      ],
+      "image_dtype": "uint8",
+      "label_dtype": "uint8",
+      "label_range": [
+        0,
+        7
+      ],
+      "counts": [
+        244,
+        624,
+        311,
+        579,
+        243,
+        284,
+        666,
+        470
+      ]
+    }
+  },
+  "exact_duplicate_groups": 17,
+  "duplicate_rows": 34,
+  "cross_split_exact_groups": 9,
+  "cross_split_exact_rows": 18,
+  "label_conflict_groups": 1,
+  "cross_split_label_conflict_groups": 1
+}

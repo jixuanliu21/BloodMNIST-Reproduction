@@ -1,0 +1,47 @@
+{
+  "status": "NEAR_MATCH_EVIDENCE",
+  "acevedo_manifest_unique_paths": 14543,
+  "cytosae_evaluated_paths": 14525,
+  "acevedo_source_sha256_duplicate_groups": 17,
+  "acevedo_source_sha256_duplicate_excess": 17,
+  "original_file_sha256_cross_dataset": "UNCONFIRMED_NPZ_HAS_NO_SOURCE_FILES",
+  "cytosae_source_sha256_verified": 14525,
+  "total_bloodmnist_exact_overlap": 0,
+  "total_bloodmnist_near_candidates": 14474,
+  "unique_bloodmnist_near_candidates": 14472,
+  "ambiguous_near_candidates": 2,
+  "unique_cytosae_sources_near": 14456,
+  "near_thresholds": {
+    "phash_max_hamming": 6,
+    "rgb_max_mae": 14,
+    "rgb_min_correlation": 0.96
+  },
+  "near_is_source_identity_proof": false,
+  "unique_cytosae_sources_exact": 0,
+  "per_split": {
+    "train": {
+      "size": 11959,
+      "cytosae_exact": 0,
+      "cytosae_exact_fraction": 0.0,
+      "cytosae_near_additional": 10127,
+      "cytosae_ambiguous_near": 1,
+      "entire_manifest_exact": 0
+    },
+    "val": {
+      "size": 1712,
+      "cytosae_exact": 0,
+      "cytosae_exact_fraction": 0.0,
+      "cytosae_near_additional": 1449,
+      "cytosae_ambiguous_near": 0,
+      "entire_manifest_exact": 0
+    },
+    "test": {
+      "size": 3421,
+      "cytosae_exact": 0,
+      "cytosae_exact_fraction": 0.0,
+      "cytosae_near_additional": 2896,
+      "cytosae_ambiguous_near": 1,
+      "entire_manifest_exact": 0
+    }
+  }
+}
